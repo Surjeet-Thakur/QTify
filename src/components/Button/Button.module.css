@@ -1,0 +1,20 @@
+.button {
+  background-color: var(--black);
+  color: var(--green);
+
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+
+  padding: 12px 28px;
+  border-radius: 999px; /* pill shape */
+
+  border: 2px solid var(--green);
+  cursor: pointer;
+
+  transition: all 0.2s ease-in-out;
+}
+
+.button:hover {
+  transform: scale(1.03);
+}
